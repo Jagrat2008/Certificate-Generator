@@ -77,3 +77,25 @@ for index, participant in enumerate(participants, start=1):
     print(f"Certificate generated for {name}")
 
 print("\nAll certificates generated successfully!")
+
+
+# Combine all certificates into one PDF #
+
+certificate_files = sorted(
+    [f for f in os.listdir("certificates") if f.endswith(".png")]
+)
+
+images = []
+
+for file in certificate_files:
+    image = Image.open(os.path.join("certificates", file))
+    images.append(image.convert("RGB"))
+
+if images:
+    images[0].save(
+        "certificates/all_certificates.pdf",
+        save_all=True,
+        append_images=images[1:]
+    )
+
+print("All certificates combined into one PDF!")
