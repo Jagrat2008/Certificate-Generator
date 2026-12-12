@@ -43,6 +43,4 @@ The project generates:
 
 ## 🤖 AI Assistance
 
-ChatGPT was used for guidance, debugging, and improving the certificate generator.
-
-One issue encountered during development was the positioning of participant names. The initial suggested position did not align correctly with the certificate design. I tested the output and adjusted the positioning to make the names properly centred.
+ChatGPT was used for guidance, debugging, coding, uploading and improving the certificate generator.
